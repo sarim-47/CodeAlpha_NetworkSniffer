@@ -1,15 +1,16 @@
-# Task 2: Phishing Awareness <br>
+# Task 1: Network Sniffer <br>
 <br>
-The objective of this task was to understand the risks associated with phishing attacks and learn effective mitigation strategies. <br>
+In this project, I developed a basic Network Sniffer to capture and analyze data packets on a local network. <br>
 <br>
 ## Tools & Technologies Used <br>
+* **Language:** Python <br>
 * **Environment:** Kali Linux <br>
-* **Platform:** Python-based simulation <br>
+* **Libraries:** Scapy <br>
 <br>
 ## What I Did <br>
-* Observed the working mechanisms of phishing emails and fraudulent login pages. <br>
-* Conducted research on phishing protection mechanisms to educate users. <br>
-* Executed awareness scripts to identify and analyze security vulnerabilities. <br>
+* Developed a packet sniffing script to monitor network traffic. <br>
+* Analyzed packet headers including Source IP, Destination IP, and Protocols. <br>
+* Observed real-time network traffic data within the Kali Linux terminal. <br>
 <br>
 ## Learning Outcome <br>
-I learned about the dangers of social engineering and phishing, and how to protect against them through email header analysis and URL verification.
+Through this task, I gained a practical understanding of how data is transmitted across a network and the role of sniffing in network monitoring and Man-in-the-Middle (MITM) analysis.
